@@ -1,0 +1,3 @@
+baseURL = 'https://mostlylogical.com/'
+locale = 'en-us'
+title = 'Mostly Logical'
