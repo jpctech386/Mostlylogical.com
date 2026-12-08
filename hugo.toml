@@ -1,4 +1,103 @@
-baseURL = 'https://mostlylogical.com'
-languageCode = 'en-us'
-title = 'Mostly Logical'
-theme = 'PaperMod'
+baseURL = "https://mostlylogical.com"
+languageCode = "en-us"
+title = "Mostly Logical"
+theme = "PaperMod"
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+[pagination]
+  pagerSize = 10
+
+[minify]
+  disableXML = true
+  minifyOutput = true
+
+# Required for PaperMod's built-in Search page
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  env = "production"
+  title = "Mostly Logical"
+  description = "Exploring data science, systems, and the gray areas where logic meets law and human behavior."
+  author = "JP"
+  defaultTheme = "auto" # Respects system preference + enables light/dark toggle
+  disableThemeToggle = false
+
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = false
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  disableSpecial1stPost = false
+  hidemeta = false
+  hideSummary = false
+  showtoc = true
+  tocopen = false
+
+  # Home Page Bio Banner
+  [params.homeInfoParams]
+    Title = "Hi, I'm JP 👋"
+    Content = "I'm just finding my place in the world, and I started this space to share my thoughts on tech, science, and how the legal system catches up to advancing and emerging changes in society - or how it could do that better, as the case may be."
+Welcome to **Mostly Logical**—a space for notes on data science, software systems, and the gray areas where strict logic meets law and human behavior.
+"""
+
+  # Social Icons (uncomment or add whichever ones you want)
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/jpctech386/"
+
+  # [[params.socialIcons]]
+  #   name = "linkedin"
+  #   url = "https://linkedin.com"
+
+  # [[params.socialIcons]]
+  #   name = "email"
+  #   url = "mailto:hello@mostlylogical.com"
+
+  [params.fuseOpts]
+    isCaseSensitive = false
+    shouldSort = true
+    location = 0
+    distance = 1000
+    threshold = 0.4
+    minMatchCharLength = 0
+    keys = ["title", "permalink", "summary", "content"]
+
+# Top-Right Navigation Menu
+[[menu.main]]
+  identifier = "posts"
+  name = "Posts"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "projects"
+  name = "Projects"
+  url = "/projects/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "search"
+  name = "Search"
+  url = "/search/"
+  weight = 30
+
+[[menu.main]]
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  weight = 40
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+    codeFences = true
+    guessSyntax = true
+    lineNos = false
