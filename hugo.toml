@@ -1,3 +1,4 @@
-baseURL = 'https://mostlylogical.com/'
-locale = 'en-us'
+baseURL = 'https://mostlylogical.com'
+languageCode = 'en-us'
 title = 'Mostly Logical'
+theme = 'PaperMod'
