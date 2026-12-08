@@ -45,9 +45,7 @@ buildExpired = false
   [params.homeInfoParams]
     Title = "Hi, I'm JP 👋"
     Content = "I'm just finding my place in the world, and I started this space to share my thoughts on tech, science, and how the legal system catches up to advancing and emerging changes in society - or how it could do that better, as the case may be."
-"""
-Welcome to **Mostly Logical**—a space for notes on data science, software systems, and the gray areas where strict logic meets law and human behavior.
-"""
+"""Welcome to **Mostly Logical**—a space for notes on data science, software systems, and the gray areas where strict logic meets law and human behavior."""
 
   # Social Icons (uncomment or add whichever ones you want)
   [[params.socialIcons]]
