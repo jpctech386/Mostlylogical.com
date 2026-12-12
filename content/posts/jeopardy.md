@@ -1,7 +1,7 @@
 +++
 date = '2026-12-10 19:25:00'
 draft = true
-title = 'Double Jeopardy: an amateur rant.'
+title = 'Double Jeopardy: Amateur Musings.'
 +++
 
 Hello again!  
@@ -14,10 +14,14 @@ So first the context - Luigi Mangione, infamous for killing a United Healthcare 
 
 Given the Fifth Amendment prohibits double jeopardy, as defined [here](https://en.wikipedia.org/wiki/Fifth_Amendment_to_the_United_States_Constitution): 
 
->'nor shall any person be subject for the same offense to be twice put in jeopardy of life or limb;'
+>nor shall any person be subject for the same offense to be twice put in jeopardy of life or limb;.
 
 Why is this guy going through both federal and state trials?  Isnt that two trials for the same criminal act?   Well, according to the judge [making the decision](https://abcnews.com/US/judge-decide-luigi-mangione-face-separate-state-murder/story?id=138794939): 
 
->The state and federal charges address different harms
+>The state and federal charges address different harms.
 
-What does thst even mean?  It's the same singluar act of violence on trial, is it not?  Well, apparently not.
+What does that even mean?  It's the same singluar act of violence on trial, is it not?  Well, apparently not.
+
+In Luigi's case, he was on trial in federal court for charges of interstate stalking, which is what he pled guilty to.  The actual murder charge was the New York State court's problem.   This is how they got him.  The judge decided that stalking across state lines is a different form of harm against someone compared to shooting them dead in the back as they enter a building, and therefore the State trial is different enough to continue even though he pled guilty to the federal stalking charges.  
+
+So thats interesting, but makes sense.  Luigi did travel from Pennsylvania to NYC to do the deed, so it makes sense that the Feds would slap him  with an interstate charge.  It salso makes sense that the state level woould be the one to handle the actual murder charge.

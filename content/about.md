@@ -1,7 +1,7 @@
 ---
 title: "About"
 url: "/about/"
-summary: "About JP and Mostly Logical"
+summary: "About Me and Mostly Logical"
 ShowReadingTime: false
 ShowPostNavLinks: false
 ---
