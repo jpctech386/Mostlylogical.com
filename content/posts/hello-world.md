@@ -7,4 +7,4 @@ title = 'Hello World'
 
 >Hello World!
 
->My name is JP, and I Started this blog to discuss all sorts of things.
+>My name is JP, and I started this blog to discuss all sorts of things.
