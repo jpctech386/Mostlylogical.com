@@ -44,7 +44,7 @@ buildExpired = false
   # Home Page Bio Banner
   [params.homeInfoParams]
     title = "Hello and Welcome! 👋"
-    content = "'m JP—an IT student exploring technology, data, and how the legal system adapts to emerging tools. Welcome to **Mostly Logical!**"
+    content = "I'm JP — an IT student exploring technology, data, and how the legal system adapts to emerging tools. Welcome to **Mostly Logical!**"
 
   # Social Icons (uncomment or add whichever ones you want)
 
