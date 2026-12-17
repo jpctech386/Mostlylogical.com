@@ -1,6 +1,6 @@
 +++
 date = '2026-12-10 19:25:00'
-draft = true
+draft = false
 title = 'Double Jeopardy: Amateur Musings.'
 +++
 
@@ -26,4 +26,8 @@ In Luigi's case, he was on trial in federal court for charges of interstate stal
 
 So thats interesting, but makes sense.  Luigi did travel from Pennsylvania to NYC to do the deed, so it makes sense that the Feds would slap him  with an interstate charge.  It also makes sense that the state level would be the one to handle the actual murder charge.
 
-What doesnt make sense to me is this: in researching this post, I learned about the  ["Dual Sovereignty" Doctrine](https://www.congress.gov/crs-product/LSB10763).  According to it, breaking both state and federal laws creates two separate offenses, as they are separate governments.  Cities and Counties dont count as separate under this, they go under State.  So Federal and state could both charge someone with the same  thing and it would be allowed.  It feels like that one  goes against the spirit of the fifth amendment.
+What doesnt make sense to me is this: in researching this post, I learned about the  ["Dual Sovereignty" Doctrine](https://www.congress.gov/crs-product/LSB10763).  According to it, breaking both state and federal laws creates two separate offenses, as they are separate governments.  Cities and Counties dont count as separate under this, they go under State.  So Federal and state could both charge someone with the same thing and it would be allowed.  It feels like that one  goes against the spirit of the fifth amendment.  
+
+I suppose Dual Sovereignty makes sense if you consider the various state and federal goverments to be separate governments in the same way France and Spain are separate goverments under the European Union.  In  that sense, it makes sense for NY to charge Luigi for the murder and Federal to prosecute the interstate stalking charge since the murder happened in NY and Federal handles interstate anything.  But I could never understand both state and federal prosecuting the murder charge simultaneously and that being anything but double jeopardy.  
+
+I will research further to find out more, but this post has gone on long enough.  I'll be back soon with more musings.
